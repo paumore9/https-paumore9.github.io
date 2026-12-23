@@ -1,0 +1,42 @@
+---
+title: "About"
+---
+
+# About me
+
+I am a Cartography MSc student with an academic background
+in Economics and International Studies.
+
+My interests lie at the intersection of spatial data,
+cartography, environmental analysis and geographical
+information systems.
+
+## Education
+
+**Erasmus Mundus MSc in Cartography**
+
+Technical University of Munich · TU Wien · TU Dresden
+
+2026–2028
+
+**Double Bachelor's Degree in Economics and International Studies**
+
+Universidad Carlos III de Madrid
+
+2019–2024
+
+## Technical skills
+
+- **GIS:** QGIS, ArcGIS
+- **Programming:** Python, R
+- **Remote sensing:** Sentinel-2, raster analysis
+- **Spatial analysis:** Geoprocessing, spatial statistics
+- **Cartography:** Thematic mapping, visualisation
+
+## Languages
+
+- Spanish — Native
+- English — C1
+- French — B2
+- Portuguese — B2
+- German — A2

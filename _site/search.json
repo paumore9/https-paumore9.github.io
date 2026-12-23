@@ -1,0 +1,79 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A collection of cartographic, geospatial and remote sensing projects.\n\n\nRio de Janeiro · Brazil\nExploring urban environments through aerial orthophotography and street-level imagery.\nTools: Python, QGIS, Mapillary API.\nProject documentation coming soon.\n\n\n\n\nMartín de Valdeiglesias · Spain\nRemote sensing analysis of wildfire-affected areas using Sentinel-2 imagery and spectral indices.\nTools: QGIS, Sentinel-2, NDVI, dNBR.\nProject documentation coming soon.\n\n\n\n\nMunich · Germany\nCartographic design of an urban mobility network integrating public transport and urban infrastructure.\nTools: QGIS, OpenStreetMap.\nProject documentation coming soon."
+  },
+  {
+    "objectID": "projects.html#urban-imagery",
+    "href": "projects.html#urban-imagery",
+    "title": "Projects",
+    "section": "",
+    "text": "Rio de Janeiro · Brazil\nExploring urban environments through aerial orthophotography and street-level imagery.\nTools: Python, QGIS, Mapillary API.\nProject documentation coming soon."
+  },
+  {
+    "objectID": "projects.html#wildfire",
+    "href": "projects.html#wildfire",
+    "title": "Projects",
+    "section": "",
+    "text": "Martín de Valdeiglesias · Spain\nRemote sensing analysis of wildfire-affected areas using Sentinel-2 imagery and spectral indices.\nTools: QGIS, Sentinel-2, NDVI, dNBR.\nProject documentation coming soon."
+  },
+  {
+    "objectID": "projects.html#munich",
+    "href": "projects.html#munich",
+    "title": "Projects",
+    "section": "",
+    "text": "Munich · Germany\nCartographic design of an urban mobility network integrating public transport and urban infrastructure.\nTools: QGIS, OpenStreetMap.\nProject documentation coming soon."
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "I am a Cartography MSc student with an academic background in Economics and International Studies.\nMy interests lie at the intersection of spatial data, cartography, environmental analysis and geographical information systems.\n\n\nErasmus Mundus MSc in Cartography\nTechnical University of Munich · TU Wien · TU Dresden\n2026–2028\nDouble Bachelor’s Degree in Economics and International Studies\nUniversidad Carlos III de Madrid\n2019–2024\n\n\n\n\nGIS: QGIS, ArcGIS\nProgramming: Python, R\nRemote sensing: Sentinel-2, raster analysis\nSpatial analysis: Geoprocessing, spatial statistics\nCartography: Thematic mapping, visualisation\n\n\n\n\n\nSpanish — Native\nEnglish — C1\nFrench — B2\nPortuguese — B2\nGerman — A2"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About",
+    "section": "",
+    "text": "Erasmus Mundus MSc in Cartography\nTechnical University of Munich · TU Wien · TU Dresden\n2026–2028\nDouble Bachelor’s Degree in Economics and International Studies\nUniversidad Carlos III de Madrid\n2019–2024"
+  },
+  {
+    "objectID": "about.html#technical-skills",
+    "href": "about.html#technical-skills",
+    "title": "About",
+    "section": "",
+    "text": "GIS: QGIS, ArcGIS\nProgramming: Python, R\nRemote sensing: Sentinel-2, raster analysis\nSpatial analysis: Geoprocessing, spatial statistics\nCartography: Thematic mapping, visualisation"
+  },
+  {
+    "objectID": "about.html#languages",
+    "href": "about.html#languages",
+    "title": "About",
+    "section": "",
+    "text": "Spanish — Native\nEnglish — C1\nFrench — B2\nPortuguese — B2\nGerman — A2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Understanding the world through spatial data.",
+    "section": "",
+    "text": "CARTOGRAPHY · GIS · REMOTE SENSING\n\n\n\nI am a Cartography MSc student interested in geospatial analysis, remote sensing and the social, economic and environmental dimensions of geographical phenomena.\n\nExplore my projects → More about me"
+  },
+  {
+    "objectID": "index.html#selected-work",
+    "href": "index.html#selected-work",
+    "title": "Understanding the world through spatial data.",
+    "section": "Selected work",
+    "text": "Selected work\n\n\n\n01 / URBAN ANALYSIS\n\n\nUrban Imagery Dataset\nExploring cities through aerial and street-level imagery.\nPython · QGIS · Mapillary\n\n\n\n\n02 / REMOTE SENSING\n\n\nWildfire Remote Sensing\nMapping burned areas and vegetation changes using satellite imagery.\nSentinel-2 · QGIS · Raster Analysis\n\n\n\n\n03 / CARTOGRAPHIC DESIGN\n\n\nMunich Urban Mobility\nDesigning accessible transport networks and urban maps.\nQGIS · OpenStreetMap"
+  },
+  {
+    "objectID": "index.html#areas-of-interest",
+    "href": "index.html#areas-of-interest",
+    "title": "Understanding the world through spatial data.",
+    "section": "Areas of interest",
+    "text": "Areas of interest\n\nSpatial Data Analysis Cartographic Design Remote Sensing Spatial Statistics Environmental Mapping"
+  }
+]

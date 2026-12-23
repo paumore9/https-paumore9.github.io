@@ -1,0 +1,44 @@
+---
+title: "Projects"
+---
+
+# Selected projects
+
+A collection of cartographic, geospatial and remote sensing projects.
+
+## Urban Imagery Dataset {#urban-imagery}
+
+**Rio de Janeiro · Brazil**
+
+Exploring urban environments through aerial orthophotography
+and street-level imagery.
+
+**Tools:** Python, QGIS, Mapillary API.
+
+*Project documentation coming soon.*
+
+---
+
+## Wildfire Remote Sensing {#wildfire}
+
+**Martín de Valdeiglesias · Spain**
+
+Remote sensing analysis of wildfire-affected areas using
+Sentinel-2 imagery and spectral indices.
+
+**Tools:** QGIS, Sentinel-2, NDVI, dNBR.
+
+*Project documentation coming soon.*
+
+---
+
+## Munich Urban Mobility {#munich}
+
+**Munich · Germany**
+
+Cartographic design of an urban mobility network integrating
+public transport and urban infrastructure.
+
+**Tools:** QGIS, OpenStreetMap.
+
+*Project documentation coming soon.*

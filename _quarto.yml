@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Paula Moreno"
+  description: "Cartography, GIS and Geospatial Analysis"
+  navbar:
+    background: "#142D3B"
+    foreground: "#FFFFFF"
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: about.qmd
+        text: About
+    right:
+      - icon: github
+        href: https://github.com/paumore9
+      - icon: linkedin
+        href: https://www.linkedin.com/
+
+  page-footer:
+    center: "© 2026 Paula Moreno · Cartography & Geospatial Analysis"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
+    smooth-scroll: true

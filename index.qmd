@@ -1,0 +1,72 @@
+---
+title: ""
+---
+
+::: {.hero}
+
+<div class="hero-label">
+CARTOGRAPHY · GIS · REMOTE SENSING
+</div>
+
+# Understanding the world through spatial data.
+
+I am a Cartography MSc student interested in geospatial
+analysis, remote sensing and the social, economic and
+environmental dimensions of geographical phenomena.
+
+<div class="hero-buttons">
+<a href="projects.html" class="button-main">Explore my projects →</a>
+<a href="about.html" class="button-secondary">More about me</a>
+</div>
+
+:::
+
+---
+
+## Selected work
+
+::: {.project-grid}
+
+::: {.project-card}
+<div class="project-number">01 / URBAN ANALYSIS</div>
+
+### Urban Imagery Dataset
+
+Exploring cities through aerial and street-level imagery.
+
+<span>Python · QGIS · Mapillary</span>
+:::
+
+::: {.project-card}
+<div class="project-number">02 / REMOTE SENSING</div>
+
+### Wildfire Remote Sensing
+
+Mapping burned areas and vegetation changes using satellite imagery.
+
+<span>Sentinel-2 · QGIS · Raster Analysis</span>
+:::
+
+::: {.project-card}
+<div class="project-number">03 / CARTOGRAPHIC DESIGN</div>
+
+### Munich Urban Mobility
+
+Designing accessible transport networks and urban maps.
+
+<span>QGIS · OpenStreetMap</span>
+:::
+
+:::
+
+---
+
+## Areas of interest
+
+::: {.interest-list}
+<span>Spatial Data Analysis</span>
+<span>Cartographic Design</span>
+<span>Remote Sensing</span>
+<span>Spatial Statistics</span>
+<span>Environmental Mapping</span>
+:::
